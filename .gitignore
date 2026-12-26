@@ -1,0 +1,21 @@
+# Entornos virtuales
+venv/
+env/
+.venv/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Notebooks de Jupyter
+.ipynb_checkpoints/
+
+# Datos crudos pesados (el equipo los descarga desde Kaggle)
+data/raw/*.csv
+data/raw/*.data
+
+# IDEs / Sistema
+.vscode/
+.idea/
+.DS_Store

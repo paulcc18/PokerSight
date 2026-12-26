@@ -1,0 +1,66 @@
+{
+  "total_manos": 1000000,
+  "archivo_fuente": "poker-hand-testing.data",
+  "frecuencias": {
+    "0": {
+      "nombre": "Carta Alta (Nothing)",
+      "conteo": 501209,
+      "probabilidad": 0.501209,
+      "porcentaje": 50.1209
+    },
+    "1": {
+      "nombre": "Un Par (One pair)",
+      "conteo": 422498,
+      "probabilidad": 0.422498,
+      "porcentaje": 42.2498
+    },
+    "2": {
+      "nombre": "Doble Par (Two pairs)",
+      "conteo": 47622,
+      "probabilidad": 0.047622,
+      "porcentaje": 4.7622
+    },
+    "3": {
+      "nombre": "Trío (Three of a kind)",
+      "conteo": 21121,
+      "probabilidad": 0.021121,
+      "porcentaje": 2.1121
+    },
+    "4": {
+      "nombre": "Escalera (Straight)",
+      "conteo": 3885,
+      "probabilidad": 0.003885,
+      "porcentaje": 0.3885
+    },
+    "5": {
+      "nombre": "Color (Flush)",
+      "conteo": 1996,
+      "probabilidad": 0.001996,
+      "porcentaje": 0.1996
+    },
+    "6": {
+      "nombre": "Full House",
+      "conteo": 1424,
+      "probabilidad": 0.001424,
+      "porcentaje": 0.1424
+    },
+    "7": {
+      "nombre": "Póker (Four of a kind)",
+      "conteo": 230,
+      "probabilidad": 0.00023,
+      "porcentaje": 0.023
+    },
+    "8": {
+      "nombre": "Escalera de Color (Straight flush)",
+      "conteo": 12,
+      "probabilidad": 1.2e-05,
+      "porcentaje": 0.0012
+    },
+    "9": {
+      "nombre": "Escalera Real (Royal flush)",
+      "conteo": 3,
+      "probabilidad": 3e-06,
+      "porcentaje": 0.0003
+    }
+  }
+}
